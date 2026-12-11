@@ -1,0 +1,104 @@
+body{
+    background-color: #11224E;
+}
+#opponents, #score{
+    display: flex;
+    justify-content: space-evenly;
+    font-size: 24px;
+    color: white;
+    margin: 20px;
+    font-family: rock salt, cursive;
+}
+h1{
+    text-align: center;
+    color: #ffbb54;
+    font-family: rock salt, cursive;
+}
+#hands{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 50px;
+}
+#player-hand, #computer-hand{
+    font-size: 100px;
+    color: white;
+
+}
+#choices{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 100px;
+    height: 50px;
+    
+}
+.choice{
+    display: flex;
+    height: 100px;
+    width: 100px;
+    background-color: #748DA6;
+    border : 2px solid black;
+    margin-left: auto;
+    margin-right: auto;
+    color: white;
+    font-size: 35px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+#box{
+    
+    backdrop-filter: blur(10px);
+}
+.choice:hover{
+    background-color: #ffbb54;
+    cursor: pointer;
+}
+#hands {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    overflow: hidden;
+}
+
+#player-hand,
+#computer-hand {
+    font-size: 80px;
+}
+
+/* Animation classes */
+.move-player {
+    animation: playerMove 0.5s ease-in-out;
+}
+
+.move-computer {
+    animation: computerMove 0.5s ease-in-out;
+}
+
+@keyframes playerMove {
+    0% {
+        transform: translateX(0);
+    }
+
+    50% {
+        transform: translateX(80px);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+
+@keyframes computerMove {
+    0% {
+        transform: translateX(0);
+    }
+
+    50% {
+        transform: translateX(-80px);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
